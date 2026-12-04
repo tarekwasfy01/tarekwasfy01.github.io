@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virtual Cables for Windows Privacy Policy</title>
+<title>Virtual Cables for macOS Privacy Policy</title>
 <style>body{max-width:760px;margin:48px auto;padding:0 22px;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:CanvasText;background:Canvas}h1,h2{line-height:1.2}a{color:LinkText}address{font-style:normal}</style>
 </head>
 <body>
 <main>
-<h1>Virtual Cables for Windows Privacy Policy</h1>
+<h1>Virtual Cables for macOS Privacy Policy</h1>
 <p>Effective 4 December 2026</p>
 
 <h2>Controller and contact</h2>
@@ -18,20 +18,22 @@
 <a href="tel:+4915757071536">+49 157 57071536</a></address>
 
 <h2>Audio handled by the app</h2>
-<p>Virtual Cables creates virtual USB audio playback and recording endpoints on Windows. Audio sent to a virtual playback endpoint is buffered in memory and made available to software that reads from its matching recording endpoint. This audio can contain voices or other personal information, depending on what you route. Virtual Cables does not save the audio as a recording or send it to the developer. Software that reads the recording endpoint can record or transmit the audio under its own settings.</p>
-<p>The default USB/IP connection runs on the same PC. The app does not require an account and does not include advertising or analytics.</p>
+<p>Virtual Cables creates virtual USB audio playback and recording endpoints on macOS. Audio sent to a virtual playback endpoint is buffered in memory and made available to software that reads from its matching recording endpoint. This audio can contain voices or other personal information, depending on what you route. Virtual Cables does not save the audio as a recording or send it to the developer. Software that reads the recording endpoint can record or transmit the audio under its own settings.</p>
+<p>Local attachment uses a USB/IP connection on your Mac. The app does not require an account and does not include advertising or analytics.</p>
 
-<h2>Local settings, driver operations, and diagnostic logs</h2>
-<p>The app stores the number of virtual cables in <code>CONFIG.ini</code> and may write local logs about driver setup, device attachment, and errors. Logs can include device identifiers and local paths. The usual folder is <code>%LOCALAPPDATA%&#92;Virtual Cables</code>. Settings and logs remain until deleted. Close the app before deleting its local files. Windows can retain its own driver and device records separately.</p>
-<p>If you choose to download the USB/IP driver installer through the app, it requests release information and the installer from GitHub. GitHub and its download infrastructure receive connection information such as your IP address and the requested resource. GitHub handles these requests under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">General Privacy Statement</a>. A downloaded installer can remain on the PC until you delete it.</p>
+<h2>Optional sharing over IP</h2>
+<p>If you enable Share over IP for a cable, compatible USB/IP clients that can reach the sharing service may see device information and attach to that cable. An attached client can receive or supply audio according to the device interfaces it uses. Connection information can include the client’s IP address and the requested device identifier. USB/IP does not itself encrypt the audio stream. Disable sharing in the app to stop exposing the cable. Receiving software and remote clients control any copies they make.</p>
+
+<h2>Local preferences and retention</h2>
+<p>The app saves the list of cable names in its local macOS preferences so it can recreate the devices when it next opens. Removing a cable removes it from the saved list. To clear all saved preferences, quit the app and remove its local preferences. Audio is buffered as needed for playback and routing. Recordings created by connected software are managed in that software or wherever it saves them.</p>
 
 <h2>Support requests and legal bases</h2>
 <p>If you contact the developer, your contact details, message, and any attachments you provide are used to answer and resolve your request. The legal basis is Article 6(1)(b) GDPR where processing is needed for contractual support or requested pre-contractual steps. For other inquiries, Article 6(1)(f) applies based on the legitimate interest in responding to requests and resolving reported issues. Article 6(1)(c) applies where retention or disclosure is legally required.</p>
 <p>Providing support information is voluntary. Without contact details or enough information to identify the issue, the developer may be unable to respond or investigate it. Support correspondence is kept for as long as needed to handle the request and follow-up, and longer only where required by law or needed to establish, exercise, or defend legal claims.</p>
 <p>Email providers handle support correspondence. The published support address uses Gmail, and email processing may take place outside the EEA. Google describes its transfer safeguards, including applicable adequacy frameworks and standard contractual clauses, in its <a href="https://policies.google.com/privacy/frameworks?hl=en">data transfer framework notice</a>. The developer does not sell personal data or use it for automated decisions or profiling.</p>
 
-<h2>Microsoft Store and website</h2>
-<p>Microsoft may process information for Microsoft Store downloads, updates, and Windows diagnostics under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. This policy page is served by GitHub Pages. GitHub handles hosting and request information under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. This page adds no tracking scripts or cookies.</p>
+<h2>Mac App Store and website</h2>
+<p>Apple may process information for Mac App Store downloads, updates, and diagnostics under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. This policy page is served by GitHub Pages. GitHub handles hosting and request information under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. This page adds no tracking scripts or cookies.</p>
 
 <h2>Your GDPR rights</h2>
 <p>Where applicable, you may request access to your personal data, rectification, erasure, restriction of processing, and data portability. You may object to processing based on legitimate interests. To exercise your rights, use the contact details above. You may lodge a complaint with a competent supervisory authority, including the <a href="https://www.ldi.nrw.de/">North Rhine-Westphalia Data Protection Authority (LDI NRW)</a>.</p>
