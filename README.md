@@ -37,3 +37,4 @@ The pages remain drafts until they are checked against the final submitted
 builds. Enter the app-specific privacy URL in that app's App Store Connect
 **App Privacy** section.
 - Virtual HDD for Mac privacy: `https://tarekwasfy01.github.io/Privacy/VirtualHDD.html`
+- Virtual Touch Display privacy: `https://tarekwasfy01.github.io/Privacy/VirtualTouchDisplay.html`
