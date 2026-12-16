@@ -40,3 +40,4 @@ builds. Enter the app-specific privacy URL in that app's App Store Connect
 - Virtual Touch Display privacy: `https://tarekwasfy01.github.io/Privacy/VirtualTouchDisplay.html`
 
 - Virtual Audio Cables for Mac privacy: `https://tarekwasfy01.github.io/Privacy/VirtualAudioCables.html`
+- Faster PKG for Mac privacy: `https://tarekwasfy01.github.io/Privacy/FasterPKG.html`
