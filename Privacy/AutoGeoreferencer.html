@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Georeferencer for macOS Privacy Policy</title>
+  <style>
+    body { max-width: 760px; margin: 48px auto; padding: 0 22px; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: CanvasText; background: Canvas; }
+    h1, h2 { line-height: 1.2; }
+    a { color: LinkText; }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Auto Georeferencer for macOS Privacy Policy</h1>
+  <p><strong>Effective date:</strong> 17 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <p>The controller for personal data received directly in connection with support is:</p>
+  <address>
+    Tarek Wasfy<br>
+    Knappenberg 7<br>
+    50169 Kerpen<br>
+    Germany<br>
+    Email: <a href="mailto:tarekwasfy01@gmail.com">tarekwasfy01@gmail.com</a><br>
+    Phone: <a href="tel:+4915757071536">+49 157 57071536</a>
+  </address>
+
+  <h2>What the app does</h2>
+  <p>Auto Georeferencer helps you align a local image with a map and create georeferencing outputs. Image matching and raster processing are performed on your Mac. The app does not require an account and does not include advertising, analytics, or a developer-operated upload service.</p>
+
+  <h2>Information processed and stored locally</h2>
+  <p>The app processes the image you open, the map provider or custom tile URL you select, the approximate map location and overlay placement, matching and transformation settings, and reference map tiles needed for georeferencing. Project files can store the image path, provider settings, map coordinates, overlay position, and processing options. The app can create a georeferenced GeoTIFF, a ground control point (GCP) CSV file, and a match-preview image at the output locations you choose. Source images and generated files remain on your Mac, and the app does not upload them to the developer.</p>
+  <p>Reference tiles may be stored in a local cache to avoid downloading them again. You can choose RAM-only processing to avoid writing newly retrieved reference tiles to disk, and enable the option to delete newly downloaded tile-cache files after processing. These options do not delete previously cached tiles. The activity panel may display file paths, selected coordinates, tile coordinates, processing results, and errors; it is displayed locally and is not sent to the developer.</p>
+
+  <h2>Map providers and network requests</h2>
+  <p>When you preview or georeference an image, the app requests map tiles from the provider or custom URL you configure. Those requests disclose your Mac’s IP address, request time, tile coordinates (zoom, column, and row), and standard network metadata to the relevant server. Tile coordinates may reveal the approximate geographic area you are working with. The app sends map-tile requests, not your source image or generated outputs, to the map provider. Providers may log and retain request information under their own privacy policies. The developer does not operate or control those servers.</p>
+  <p>Map provider templates are connection settings and do not grant rights to access, download, or redistribute map data. Check provider terms, attribution rules, API-key requirements, and rate limits. Use only a service you are authorized to access.</p>
+
+  <h2>Machine-learning model download</h2>
+  <p>The MatchAnything-ELOFTR matching mode uses a model stored locally on your Mac. If the required model is not already present, the app can download it from Hugging Face. Hugging Face receives normal connection information such as your IP address, request time, and requested model files. The app verifies the downloaded model’s expected size and SHA-256 hash. Your images and map project are not sent to Hugging Face by this download. After the model is available locally, matching is performed on your Mac. SIFT matching can be used without the model.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Project files, source images, generated GeoTIFF, GCP CSV, match previews, and cached reference tiles remain on your Mac until you delete them. The RAM-only option keeps newly retrieved reference tiles in memory during processing; the cache-deletion option removes newly written tile-cache files for that run. Model files remain in the local model folder until you remove them. The developer cannot access or delete files stored only on your Mac.</p>
+
+  <h2>Support, legal basis, and your rights</h2>
+  <p>If you contact the developer, your contact details, message, and any attachments you choose to send are used to respond to your request. Where the GDPR applies, the legal basis may be Article 6(1)(b) for requested or contractual support, Article 6(1)(f) for the legitimate interest in responding to enquiries and resolving issues, and Article 6(1)(c) where processing is required by law. Providing support information is voluntary. It is retained only as long as needed to handle the request and meet applicable legal obligations. Email providers process correspondence under their own privacy terms.</p>
+  <p>Where applicable, you may request access, rectification, erasure, restriction of processing, or data portability, and object to processing based on legitimate interests. Contact the controller above. You may also lodge a complaint with a supervisory authority, including the <a href="https://www.ldi.nrw.de/">North Rhine-Westphalia Data Protection Authority</a>.</p>
+
+  <h2>Apple, website, children, and changes</h2>
+  <p>Apple may process information associated with App Store downloads, updates, and macOS diagnostics under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. This policy page is hosted on GitHub Pages; GitHub may process technical visit information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The policy page uses no analytics or advertising trackers. Auto Georeferencer is a general-purpose desktop utility and is not designed to collect personal information from children. This policy may be updated when the app or its data practices change.</p>
+
+  <p><a href="../index.html">App support</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR</a></p>
+</main>
+</body>
+</html>
