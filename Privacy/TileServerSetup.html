@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tile Server Setup Privacy Policy</title>
+  <title>Tile Server Setup for Mac Privacy Policy</title>
   <style>
     body { max-width: 760px; margin: 48px auto; padding: 0 22px; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: CanvasText; background: Canvas; }
     h1, h2 { line-height: 1.2; }
@@ -13,7 +13,7 @@
 </head>
 <body>
 <main>
-  <h1>Tile Server Setup Privacy Policy</h1>
+  <h1>Tile Server Setup for Mac Privacy Policy</h1>
   <p><strong>Effective date:</strong> 17 December 2026</p>
   <p><strong>App Store bundle identifier:</strong> <code>com.tarekwasfy.tileserversetup</code></p>
 
@@ -28,32 +28,32 @@
     Phone: <a href="tel:+4915757071536">+49 157 57071536</a>
   </address>
 
-  <h2>What the application does</h2>
-  <p>Tile Server Setup is a Windows desktop utility. It can generate XYZ map tiles from a GeoTIFF or BigTIFF using a local GDAL runtime, serve tiles from a folder or MBTiles database, and show a local preview. It does not require an account and does not include advertising, analytics, or a developer-operated upload service.</p>
+  <h2>What the app does</h2>
+  <p>Tile Server Setup for Mac is a desktop utility for generating map tiles from GeoTIFF or BigTIFF files and serving tile data from an XYZ/TMS folder or an MBTiles database. It includes a local map preview and a configurable HTTPS tile server. The app does not require an account and has no advertising, analytics, or developer-operated upload service.</p>
 
-  <h2>Information processed on your PC</h2>
-  <p>The application processes the raster, tile folder, or MBTiles database you choose, along with related local file paths, tile coordinates, zoom levels, tile formats, and server settings needed to generate or serve tiles. Generated tiles are written to the output folder you select. Existing tile files and MBTiles databases are read from their selected locations. This processing takes place on your PC; the application does not send your source files, generated tiles, database, or file paths to the developer.</p>
-  <p>The activity log appears in the application window. It can show local paths, server and certificate status, GDAL messages, and tile request paths or errors. The application does not send this log to the developer or save it as a separate log file. The embedded WebView2 preview uses a local browser data folder on your PC, which may contain local preview cache or runtime data.</p>
+  <h2>Information processed on your Mac</h2>
+  <p>The app processes the raster, tile folder, or MBTiles database that you select, along with local file paths, tile coordinates, zoom levels, tile formats, and server settings needed to generate or serve the requested map tiles. Generated tiles are written to the output folder you choose. Existing tile files and databases are read from their selected locations. This processing takes place on your Mac. The app does not send your source files, generated tiles, database, or file paths to the developer.</p>
+  <p>The in-app activity log may show local paths, server and certificate status, processing messages, and tile request paths or errors. The app does not send this log to the developer or retain a separate server access history. The embedded preview may use a local browser profile for temporary preview and runtime data; that profile remains on your Mac.</p>
 
   <h2>Local HTTPS tile server and network access</h2>
-  <p>The tile server starts only when you choose to start it. It listens on the bind address and port shown in the application (port 8443 by default). The default bind address, 0.0.0.0, listens on all network interfaces. You can choose a different address, including localhost, to limit where the server accepts connections. A router, firewall, or reverse proxy may affect whether other devices can reach it; the application does not publish your PC to the Internet by itself.</p>
-  <p>While the server is running, connected map clients can request the tile paths they need. A request path contains tile coordinates (zoom, column, and row), which may reveal the area being viewed. Tile content is returned from the local folder or database you selected. The application may display some successful tile paths and missing-tile requests in its in-window activity log. It does not retain a server access history or transmit client IP addresses, request paths, or served map data to the developer. Other devices, network administrators, firewall software, and systems you configure to relay traffic may process connection details under their own practices.</p>
+  <p>The tile server runs only after you choose to start it. It listens on the bind address and port shown in the app (port 8443 by default). The default bind address, 0.0.0.0, listens on all network interfaces. You can choose another address, including localhost, to limit where the server accepts connections. A router, firewall, or reverse proxy may affect whether other devices can reach it; the app does not publish your Mac to the Internet by itself.</p>
+  <p>While the server is running, connected map clients can request tile paths containing zoom, column, and row coordinates. These coordinates can reveal the area being viewed. The app returns tile data from the local folder or database you selected. It may show some successful tile paths and missing-tile requests in its on-screen activity log, but does not retain a server access history or transmit client IP addresses, request paths, or served map data to the developer. Other devices, network administrators, and systems you configure to relay traffic may process connection details under their own practices.</p>
 
   <h2>Local HTTPS certificates</h2>
-  <p>To provide HTTPS, the application runs its bundled PowerShell helper to create a local certificate authority and server certificate for your PC. The certificates and their private keys are stored in the current Windows user’s certificate store. The helper adds the local root certificate to that user’s trusted root store and writes public certificate files and a certificate thumbprint to the application’s certificate folder. The application uses the server certificate to encrypt connections to the tile server. Certificate and key material are not sent to the developer. To stop trusting the certificate, remove the Tile Server Setup root certificate from the current user’s Windows trusted root store; you can also remove the generated public certificate files from the application folder.</p>
+  <p>When HTTPS is enabled, certificate data used by the local tile server is created and stored on your Mac. Private key material remains on the device and is not sent to the developer. The app may write public certificate files to its designated local certificate folder so that you can configure client devices to trust the server. You can remove generated certificate files and certificates from the local certificate/key store using macOS certificate management tools.</p>
 
-  <h2>Third-party components</h2>
-  <p>Tile Server Setup can use GDAL for local raster processing and Microsoft Edge WebView2 for its embedded preview. These components perform the functions described above on your PC. Their providers may process information under their own terms and privacy notices, including any diagnostics enabled by your Windows settings or runtime installation. The app’s preview is generated locally and does not need to load a third-party map website.</p>
+  <h2>Local components</h2>
+  <p>In tile-generation mode, the app uses GDAL locally to process the raster you select. The embedded browser component renders the local preview. The app’s preview does not need to load a third-party map website. These components may have separate privacy terms or diagnostics governed by their providers and your macOS settings.</p>
 
   <h2>Retention and deletion</h2>
-  <p>Source files remain at their original locations, and generated tiles remain in the output folder you choose until you delete them. The application’s preview data remains in its local WebView2 data folder until removed. The local certificates remain in the Windows certificate stores until you remove them. The developer cannot access or delete information stored only on your PC.</p>
+  <p>Source files remain at their original locations, and generated tiles remain in the output folder you choose until you delete them. Local preview data remains in the app’s browser profile until removed. Generated certificate files remain in their selected local folder until you delete them, and certificates remain in the macOS certificate/key store until you remove them. The developer cannot access or delete information stored only on your Mac.</p>
 
   <h2>Support, legal basis, and your rights</h2>
-  <p>If you contact the developer, the contact details, message, and any attachments you choose to send are used to respond to your request. Where the GDPR applies, the legal basis may be Article 6(1)(b) for requested or contractual support, Article 6(1)(f) for the legitimate interest in responding to enquiries and resolving issues, and Article 6(1)(c) where processing is required by law. Providing support information is voluntary. It is retained only as long as needed to handle the request and meet applicable legal obligations. Email providers process correspondence under their own privacy terms.</p>
+  <p>If you contact the developer, your contact details, message, and any attachments you choose to send are used to respond to your request. Where the GDPR applies, the legal basis may be Article 6(1)(b) for requested or contractual support, Article 6(1)(f) for the legitimate interest in responding to enquiries and resolving issues, and Article 6(1)(c) where processing is required by law. Providing support information is voluntary. It is retained only as long as needed to handle the request and meet applicable legal obligations. Email providers process correspondence under their own privacy terms.</p>
   <p>Where applicable, you may request access, rectification, erasure, restriction of processing, or data portability, and object to processing based on legitimate interests. Contact the controller above. You may also lodge a complaint with a supervisory authority, including the <a href="https://www.ldi.nrw.de/">North Rhine-Westphalia Data Protection Authority</a>.</p>
 
-  <h2>Website, children, and changes</h2>
-  <p>This policy is hosted on GitHub Pages. GitHub may process technical visit information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The policy page uses no analytics or advertising trackers. Tile Server Setup is a general-purpose mapping utility and is not designed to collect personal information from children. This policy may be updated when the application or its data practices change.</p>
+  <h2>Apple, website, children, and changes</h2>
+  <p>Apple may process information associated with App Store downloads, updates, and macOS diagnostics under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. This policy page is hosted on GitHub Pages; GitHub may process technical visit information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The policy page uses no analytics or advertising trackers. Tile Server Setup for Mac is a general-purpose mapping utility and is not designed to collect personal information from children. This policy may be updated when the app or its data practices change.</p>
 
   <p><a href="../index.html">App support</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR</a></p>
 </main>

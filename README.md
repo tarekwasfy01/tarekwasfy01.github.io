@@ -45,4 +45,4 @@ builds. Enter the app-specific privacy URL in that app's App Store Connect
 - Virtual Security Key for Mac privacy: `https://tarekwasfy01.github.io/Privacy/VirtualSecurityKey.html`
 
 - Frame Map Downloader for Mac privacy: `https://tarekwasfy01.github.io/Privacy/FrameMapDownloader.html`
-- Tile Server Setup privacy: `https://tarekwasfy01.github.io/Privacy/TileServerSetup.html`
+- Tile Server Setup for Mac privacy: `https://tarekwasfy01.github.io/Privacy/TileServerSetup.html`
