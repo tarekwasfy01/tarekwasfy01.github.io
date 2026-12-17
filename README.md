@@ -1,7 +1,7 @@
 # Public support and privacy site
 
 This is the publish-only website folder. It contains the support home page,
-twenty-eight app-specific privacy policies, and `.nojekyll` for static hosting.
+twenty-nine app-specific privacy policies, and `.nojekyll` for static hosting.
 
 ## Publish with GitHub Pages
 
@@ -43,3 +43,5 @@ builds. Enter the app-specific privacy URL in that app's App Store Connect
 - Faster PKG for Mac privacy: `https://tarekwasfy01.github.io/Privacy/FasterPKG.html`
 
 - Virtual Security Key for Mac privacy: `https://tarekwasfy01.github.io/Privacy/VirtualSecurityKey.html`
+
+- Frame Map Downloader for Mac privacy: `https://tarekwasfy01.github.io/Privacy/FrameMapDownloader.html`
