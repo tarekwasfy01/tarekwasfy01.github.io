@@ -1,7 +1,7 @@
 # Public support and privacy site
 
 This is the publish-only website folder. It contains the support home page,
-twenty-five app-specific privacy policies, and `.nojekyll` for static hosting.
+twenty-eight app-specific privacy policies, and `.nojekyll` for static hosting.
 
 ## Publish with GitHub Pages
 
@@ -41,3 +41,5 @@ builds. Enter the app-specific privacy URL in that app's App Store Connect
 
 - Virtual Audio Cables for Mac privacy: `https://tarekwasfy01.github.io/Privacy/VirtualAudioCables.html`
 - Faster PKG for Mac privacy: `https://tarekwasfy01.github.io/Privacy/FasterPKG.html`
+
+- Virtual Security Key for Mac privacy: `https://tarekwasfy01.github.io/Privacy/VirtualSecurityKey.html`
