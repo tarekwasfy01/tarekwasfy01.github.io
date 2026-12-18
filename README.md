@@ -1,7 +1,7 @@
 # Public support and privacy site
 
 This is the publish-only website folder. It contains the support home page,
-thirty-three app-specific privacy policies, and `.nojekyll` for static hosting.
+thirty-four app-specific privacy policies, and `.nojekyll` for static hosting.
 
 ## Publish with GitHub Pages
 
@@ -47,3 +47,4 @@ builds. Enter the app-specific privacy URL in that app's App Store Connect
 - Frame Map Downloader for Mac privacy: `https://tarekwasfy01.github.io/Privacy/FrameMapDownloader.html`
 - Tile Server Setup for Mac privacy: `https://tarekwasfy01.github.io/Privacy/TileServerSetup.html`
 - Auto Georeferencer for Mac privacy: `https://tarekwasfy01.github.io/Privacy/AutoGeoreferencer.html`
+- STL File Extension for Mac privacy: `https://tarekwasfy01.github.io/Privacy/STLFileExtension.html`
