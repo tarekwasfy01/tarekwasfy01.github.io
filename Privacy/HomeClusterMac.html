@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Cluster for Mac Privacy Policy</title>
+<style>body{max-width:760px;margin:48px auto;padding:0 22px;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:CanvasText;background:Canvas}h1,h2{line-height:1.2}a{color:LinkText}address{font-style:normal}</style>
+</head>
+<body>
+<main>
+<h1>Home Cluster for Mac Privacy Policy</h1>
+<p><strong>Effective date:</strong> December 22, 2026<br><strong>App Store bundle identifier:</strong> <code>com.tarekwasfy.homecluster</code></p>
+
+<h2>Controller and contact</h2>
+<p>Tarek Wasfy is the controller for personal data received directly in connection with app support.</p>
+<address>Tarek Wasfy<br>Knappenberg 7<br>50169 Kerpen<br>Germany<br>
+Email: <a href="mailto:tarekwasfy01@gmail.com">tarekwasfy01@gmail.com</a><br>
+Phone: <a href="tel:+4915757071536">+49 157 57071536</a></address>
+
+<h2>What Home Cluster does</h2>
+<p>Home Cluster for Mac coordinates compute work across your Mac and other computers or browser workers that join your cluster. It can discover nearby cluster nodes, display their capabilities and current workload, analyze local applications, and send selected compute tasks or remote-application requests to cluster members. The Mac app includes a local dashboard and a local service used to carry out these operations.</p>
+
+<h2>Information processed on your Mac</h2>
+<p>Home Cluster stores its cluster configuration locally, including a generated cluster and node ID, cluster name, a shared cluster secret, network port, discovery and worker settings, compute permissions, and resource limits. It also keeps local service logs and program-analysis profiles. These files are stored in the current macOS user’s application-data directory, normally <code>~/Library/Application Support/Home Cluster</code>. Logs can contain timestamps, node or cluster details, operation status, and technical errors. Profiles can contain an analyzed program’s name and path, its recommended execution strategy, and related analysis details.</p>
+<p>In the current Mac app, process observation starts automatically when the app launches. While it is running, it observes application launches and applications already running on your Mac. For each observed application it sends the process ID and executable path to Home Cluster’s local service. The service examines the executable locally and keeps a limited, in-memory list of recent observations; analysis profiles may be saved locally. This process does not automatically upload the executable or its documents to the developer. The current Mac interface does not provide a separate switch for process observation; quitting Home Cluster stops ongoing observation.</p>
+<p>For node status and task coordination, Home Cluster processes technical details such as node name and ID, operating system, processor architecture and core count, CPU and memory use, GPU name and capabilities, benchmark results, local network address, cluster membership, active task, and task progress.</p>
+
+<h2>Local network and cluster connections</h2>
+<p>When the cluster service is running, Home Cluster uses UDP broadcast discovery on the local network (port 42870 by default) and communicates directly with cluster members over HTTP (port 42871 by default). Discovery announcements can include the cluster name and ID, member count, node ID, operating system, architecture, compute capabilities, and the node’s local API address. Automatic LAN discovery and matching-cluster joining are enabled by default. When another Home Cluster node on the same local network has the same cluster name and automatic joining enabled, the apps can attempt to merge their clusters without a separate confirmation prompt. The current Mac interface does not provide a separate switch for these network services; stopping Home Cluster stops its service and discovery activity.</p>
+<p>The app does not connect to a publisher-operated cloud server. Cluster and browser-worker connections are direct between the devices you use or allow into your cluster. Local-network HTTP traffic is not encrypted by Home Cluster. Use a network you trust, limit cluster access to devices you intend to use, and keep the cluster secret and join codes private. Devices on the same network may be able to observe broadcast discovery information.</p>
+
+<h2>Compute tasks and remote applications</h2>
+<p>When you run a distributed compute operation or choose a remote execution feature, Home Cluster sends the task data needed for that operation to the selected cluster node or enabled browser worker and receives its result. Depending on the task, the data can include a compute payload, operation parameters, a program path, or command-line arguments. A selected remote node processes that information under the control of its operator. Do not send sensitive information to a node or browser worker unless you trust its operator. The developer does not receive these task payloads.</p>
+
+<h2>Retention and deletion</h2>
+<p>Configuration, program-analysis profiles, and service logs remain on your Mac until you delete them. The recent process-observation list is kept in memory while the service runs and is limited to the latest 100 observations. You can stop the service and remove the local <code>Home Cluster</code> application-data folder in Finder to delete its configuration, profiles, and logs. A cluster secret is stored in the local configuration file; deleting that file also removes the saved secret from that Mac. Information already sent to another cluster member is controlled by that device’s operator and may remain in its logs or task records.</p>
+
+<h2>Support requests and legal basis</h2>
+<p>If you contact the developer, your contact details, message, and any attachments you choose to send are used to respond to and resolve your request. Where the GDPR applies, Article 6(1)(b) is the basis for support connected with a contract or requested pre-contractual steps; Article 6(1)(f) applies to other enquiries based on the legitimate interest in responding and resolving reported issues; and Article 6(1)(c) applies where processing is required by law. Providing support information is voluntary. Correspondence is kept only as long as needed for the request and necessary follow-up, or longer where required by law or needed to establish, exercise, or defend legal claims.</p>
+<p>Email providers process support correspondence under their own privacy terms. The published support address uses Gmail. Google describes its international data-transfer safeguards in its <a href="https://policies.google.com/privacy/frameworks?hl=en">data transfer framework notice</a>. The developer does not sell personal data or use it for automated decisions or profiling.</p>
+
+<h2>Apple and GitHub Pages</h2>
+<p>Apple may process information associated with App Store downloads, updates, payments, and macOS diagnostics under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. This policy page is hosted by GitHub Pages; GitHub may process technical request information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. This page has no analytics or advertising trackers.</p>
+
+<h2>Your GDPR rights</h2>
+<p>Where applicable, you may request access to personal data about you, rectification, erasure, restriction of processing, and data portability. You may object to processing based on legitimate interests. To exercise your rights regarding support correspondence, contact the controller above. You may also lodge a complaint with a supervisory authority, including the <a href="https://www.ldi.nrw.de/">North Rhine-Westphalia Data Protection Authority (LDI NRW)</a>.</p>
+<p>Home Cluster is a general-purpose computer and network utility and is not designed to collect personal information from children. This policy may be updated when the app or its data practices change.</p>
+
+<p><a href="../index.html">App support</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">General Data Protection Regulation</a></p>
+</main>
+</body>
+</html>
