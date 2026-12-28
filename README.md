@@ -17,6 +17,7 @@ save. GitHub publishes the user site at `https://tarekwasfy01.github.io/`.
 After Pages reports the site is live, open and verify these URLs:
 
 - Support: `https://tarekwasfy01.github.io/`
+- Mustatil Legacy for Mac privacy: `https://tarekwasfy01.github.io/Privacy/MustatilLegacyMac.html`
 - Maps Downloader privacy: `https://tarekwasfy01.github.io/Privacy/MapsDownloader.html`
 - Ocean Map Downloader privacy: `https://tarekwasfy01.github.io/Privacy/OceanMapDownloader.html`
 - PyMapStitcher privacy: `https://tarekwasfy01.github.io/Privacy/PyMapStitcher.html`
